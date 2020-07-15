@@ -45,7 +45,7 @@ Examine alignment & select the most realistic
 same chromosome  
 fairly high match  
   
-Copy the lower & upper bound of Left & Right alignment, respectively  
+Copy the lower & upper bound of Left & Right alignment, respectively, from the alignment output  
 May need Blat_alignment_filter (90%) OR Filter and Sort -> Filter (c14 ==<same as source chromosome>)  
 
 
@@ -67,7 +67,17 @@ Remove beginning (1st 5 lines)
 
 7. Find-gene-by-terms: using the prior output , this gives a unique list of Nipponbare-anchored genes (the associated ones with your N22 genes), and annotation  
 
+### Enrichment/over-representation analysis: from a list of candidate genes to biological hypotheses  
 
+1. Enrichment analysis (Nipponbare genome-based)  
+Subset list of Nipponbare genes, and a ranking column (e.g. expression value, -logPvalue, your ranking)  
+We use the QTL gene list from the previous exercise (qDTF2.2 , 149 genes)  
+Steps:  
+a. Post process Find-gene-by-terms result from previous  
+b. Text Manipulation -> Cut (c5)  
+c. Text Manipulation -> Add column (Add this value: 1, iterate: Yes)  
+d. fgsea 2 : find enrichment using (1) GO annotation , (2) MAPMAN pathways, (3) OGRO , (4) QTARO  
+File has header: No  
 
 
 
