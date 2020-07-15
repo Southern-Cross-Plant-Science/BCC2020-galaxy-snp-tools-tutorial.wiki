@@ -29,15 +29,56 @@ Let's find a list of candidate genes for the *flowering* trait in the N22 genome
 Steps and tools to use  
 1. Find-gene-by-terms : directly type in the search term *flowering*, searching the Nipponbare cDNA RGAP7 annotation.  
 Inspect the output, this should be a table of genes that have the search term in their respective annotations.  
+
+
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/revgen01_findgenebyterms.png" width="750">
+
+
 2. Get-subseq : select the output of the previous step, and the gene ID **column 6**, select Use a built-in gene database and O. sativa. Nipponbare cDNA annotation.  
 The expected output would be 23 cDNA FASTA sequences for the Nipponbare genes from step 1.  
+
+
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/revgen02_getsubseq.png" width="750">
+
+
 3. Find-seq : This is essentially alignment of the Nipponbare genes to your target genome (N22). Use a **built-in gene database**, select reference database O. sativa N22 mRNA as the target.  
 Expected output would be the alignment  of the 23 genes from Nipponbare to N22 mRNA.  
+
+
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen03_findseq.png" width="750">
+
+
 4. Post process to improve the alignment results and reduce the number of candidates from N22.   
 Blat-align-filter – optional, to increase stringency  
+
+
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen04a_blatalnfilt.png" width="750">
+
+
 Text Manipulation -> Remove beginning (1st 5 lines)  
-6. Get-subseq: As in step 2, this will extract the N22 gene (mRNA) sequences from the alignment. Use gene ID **column 14**, ese a built-in gene database O. sat.N22 mRNA for this.  
+
+
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen04b_textman_remove.png" width="750">
+
+
+Expected output:  
+
+
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen04_output.png" width="750">
+
+
+5. Get-subseq: As in step 2, this will extract the N22 gene (mRNA) sequences from the alignment. Use gene ID **column 14**, use a built-in gene database O. sat.N22 mRNA for this.  
+
+
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen05_getsubseq.png" width="750">
+
+
 Expected output: 23 mRNA sequences for N22 genes that hit the Nipponbare candidates.  
+
+
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen05_output.png" width="300">
+
+
 
 ### Forward genetics: From QTLs to candidate genes across genomes  
 In this section, we will use published QTL mapping data from Yadav et al 2019, https://doi.org/10.1038/s41598-019-50880-z)  
