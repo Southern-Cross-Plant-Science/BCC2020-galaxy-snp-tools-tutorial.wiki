@@ -41,7 +41,7 @@ The expected output would be 23 cDNA FASTA sequences for the Nipponbare genes fr
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/revgen02_getsubseq.png" width="750">
 
 
-3. **Find-seq* : This is essentially alignment of the Nipponbare genes to your target genome (N22). Use a **built-in gene database**, select reference database *O. sativa* N22 mRNA as the target.  
+3. **Find-seq** : This is essentially alignment of the Nipponbare genes to your target genome (N22). Use a **built-in gene database**, select reference database *O. sativa* N22 mRNA as the target.  
 Expected output would be the alignment  of the 23 genes from Nipponbare to N22 mRNA.  
 
 
@@ -55,7 +55,7 @@ Expected output would be the alignment  of the 23 genes from Nipponbare to N22 m
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen04a_blatalnfilt.png" width="750">
 
 
-Text Manipulation -> **Remove beginning** (1st 5 lines)  
+**Text Manipulation -> Remove beginning** (1st 5 lines)  
 
 
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen04b_textman_remove.png" width="750">
@@ -127,7 +127,7 @@ Post-filtering result after 90% match filter...
 Copy the lower & upper bound of Left & Right alignment (IN LIGHT BLUE RECTANGLES), respectively, from the filtered alignment output above (**Chr02:22947842–23769036**)  
 
 
-**:heavy_exclamation_mark: BE AWARE THAT LIFT-OVER DOESN'T WORK ALL THE TIME DUE TO SIGNIFICANT VARIATIONS ACROSS GENOMES AND ASSEMBLY ERRORS!**
+:warning:  **BE AWARE THAT LIFT-OVER DOESN'T WORK ALL THE TIME DUE TO SIGNIFICANT VARIATIONS ACROSS GENOMES AND ASSEMBLY ERRORS!**
 
 
 2. **Get genes by region(s)/IDs** : from N22 mRNA; use the lower & upper bound of the lift-over results.  
@@ -231,7 +231,7 @@ For **fgsea 2**, select the process file as input and for File has header?, choo
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_menu.png" width="750">
 
 
-You can save time on repeating the analyis for different annotations by just running the job again.  
+:information_source:  You can save time on repeating the analyis for different annotations by just running the job again.  
 
 
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_histpane.png"  width="250">
