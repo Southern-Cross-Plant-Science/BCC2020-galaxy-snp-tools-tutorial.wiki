@@ -40,20 +40,31 @@ Text Manipulation -> Remove beginning (1st 5 lines)
 Expected output: 23 mRNA sequences for N22 genes that hit the Nipponbare candidates.  
 
 ### Forward genetics: From QTLs to candidate genes across genomes  
+In this section, we will use published QTL mapping data from Yadav et al 2019, https://doi.org/10.1038/s41598-019-50880-z)  
+QTLs were identified in from a biparental cross where the donor parent is of variety group aus. However, the markers used were anchored to the temperate japonica Nipponbare genome.   
+From table 5 of the publication, there are 2 QTLS we can use for the tutorial, with bp locations anchored to the Nipponbare genome:  
+
+    * GY_SS (grain yield under severe stress) qDTY11.2  : Chr11:25462601-26923782  
+    * DTF_SS (days to flower under severe stress) qDTF2.2 : Chr2:22001414–22831782  
+In the following example, **qDTF2.2** was chosen for analysis.  
+
 1. Liftover_via_SNP: from Nipponbare to N22 variety (aus), which more related to the donor variety than Nipponbare (temp japonica)  
-Examine alignment & select the most realistic  
-    * same chromosome  
+Examine alignment & select the most realistic alignment  
+    * same chromosome and spans a comparable region size  
     * fairly high match  
   
-    Copy the lower & upper bound of Left & Right alignment, respectively, from the alignment output  
-    You may need to use Blat_alignment_filter (90%) *OR* Filter and Sort -> Filter (target chromosome column 14 is the same as the as source chromosome>)  
+    Copy the lower & upper bound of Left & Right alignment, respectively, from the alignment output (**Chr02:22947842–23769036**)  
+
+     * You may need to use Blat_alignment_filter (90%) OR Filter and Sort -> Filter (target chromosome column 14 is the same as the as source chromosome>) 
+    In these examples, a  Blat_alignment_filter of 90% works best.  
 
 
-2. Get genes by region(s)/IDs : from N22 mRNA; use the lower & upper bound of the lift-over results
-In the prior example qDTF2.2: Chr02 : 22,947,842 – 23,769,036
+2. Get genes by region(s)/IDs : from N22 mRNA; use the lower & upper bound of the lift-over results.  
+Again, in the prior example **qDTF2.2**, this is **Chr02:22947842–23769036** .  
 
 3. Get-subseq : from N22 mRNA  
 Column 5 of previous output, use N22 mRNA database  
+
 4. Find-seq: using Nipponbare cDNA database, in order to annotate the N22 mRNA hits.  
 You will find duplicates, genome rearrangements here if you look at the chromosome location of the Nipponbare genes  
 
