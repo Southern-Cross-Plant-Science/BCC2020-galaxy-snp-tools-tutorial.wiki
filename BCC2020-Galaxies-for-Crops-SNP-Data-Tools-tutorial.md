@@ -39,6 +39,35 @@ Text Manipulation -> Remove beginning (1st 5 lines)
 6. Get-subseq: As in step 2, this will extract the N22 gene (mRNA) sequences from the alignment. Use gene ID **column 14**, ese a built-in gene database O. sat.N22 mRNA for this.  
 Expected output: 23 mRNA sequences for N22 genes that hit the Nipponbare candidates.  
 
+### Forward genetics: From QTLs to candidate genes across genomes  
+1. Liftover_via_SNP: from Nipponbare to N22 variety (aus), which more related to the donor variety than Nipponbare (temp japonica)  
+Examine alignment & select the most realistic  
+same chromosome  
+fairly high match  
+  
+Copy the lower & upper bound of Left & Right alignment, respectively  
+May need Blat_alignment_filter (90%) OR Filter and Sort -> Filter (c14 ==<same as source chromosome>)  
+
+
+2. Get genes by region(s)/IDs : from N22 mRNA; use the lower & upper bound of the lift-over results
+In the prior example qDTF2.2: Chr02 : 22,947,842 – 23,769,036
+
+3. Get-subseq : from N22 mRNA  
+Column 5 of previous output, use N22 mRNA database  
+4. Find-seq: using Nipponbare cDNA database, in order to annotate the N22 mRNA hits.  
+You will find duplicates, genome rearrangements here if you look at the chromosome location of the Nipponbare genes  
+
+5. Blat_alignment_filter (90%)  
+Stringent: list of N22 mRNA and their annotation, based on existing Nipponbare genome annotation  
+Prior example given  
+
+6. Post-process results: For next steps; Text Manipulation   
+Cut (c14),  
+Remove beginning (1st 5 lines)  
+
+7. Find-gene-by-terms: using the prior output , this gives a unique list of Nipponbare-anchored genes (the associated ones with your N22 genes), and annotation  
+
+
 
 
 
