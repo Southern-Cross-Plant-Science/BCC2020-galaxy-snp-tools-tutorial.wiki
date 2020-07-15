@@ -84,13 +84,13 @@ Expected output: 23 mRNA sequences for N22 genes that hit the Nipponbare candida
 In this section, we will use published QTL mapping data from Yadav et al 2019, https://doi.org/10.1038/s41598-019-50880-z)  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_yadav_page.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_yadav_page.png" width="400">
 
 
-QTLs were identified in from a biparental cross where the donor parent is of variety group aus. However, the markers used were anchored to the temperate japonica Nipponbare genome.   
+QTLs were identified in from a biparental cross where the donor parent is of variety group aus (Yadav et al. table 5 below). However, the markers used were anchored to the temperate japonica Nipponbare genome.   
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_yadav_tab5.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_yadav_tab5.png" width="750" >
 
 
 From table 5 of the publication, there are 2 QTLS we can use for the tutorial, with bp locations anchored to the Nipponbare genome:  
@@ -102,7 +102,7 @@ In the following example, **qDTF2.2** was chosen for analysis.
 1. Liftover_via_SNP: from Nipponbare to N22 variety (aus), which more related to the donor variety than Nipponbare (temp japonica)  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen01_liftover.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen01_liftover.png" width="750">
 
 
 Examine alignment & select the most realistic alignment  
@@ -112,7 +112,7 @@ Examine alignment & select the most realistic alignment
 Pre-filtering  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen01_liftover_prefilter.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen01_liftover_prefilter.png" width="750">
 
 
 You may need to use Blat_alignment_filter (90%) OR Filter and Sort -> Filter (target chromosome column 14 is the same as the as source chromosome>) In this example, a  Blat_alignment_filter of 90% works best.  
@@ -120,7 +120,7 @@ You may need to use Blat_alignment_filter (90%) OR Filter and Sort -> Filter (ta
 Post-filtering  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen01_blatalnfilt_postfilter.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen01_blatalnfilt_postfilter.png" width="750">
 
   
 
@@ -130,26 +130,26 @@ Copy the lower & upper bound of Left & Right alignment, respectively, from the f
 Again, in the prior example **qDTF2.2**, this is **Chr02:22947842–23769036** .  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen02_getgenesrgn.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen02_getgenesrgn.png" width="750">
 
 
 Expected output:  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen02_getgenesrgn_output.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen02_getgenesrgn_output.png" width="350">
 
 
 3. Get-subseq : from N22 mRNA  
 Select column 5 of previous output, use N22 mRNA database  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen03_getsubseq.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen03_getsubseq.png" width="750">
 
 
 4. Find-seq: using Nipponbare cDNA database, in order to annotate the N22 mRNA hits.  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen04_findseq.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen04_findseq.png" width="750">
 
 
 Upon inspection of the alignment output, you will find duplicates, genome rearrangements here if you look at the chromosome location of the Nipponbare genes, which may be different from the original location in N22 genome.  
@@ -157,45 +157,45 @@ Upon inspection of the alignment output, you will find duplicates, genome rearra
 5. Blat_alignment_filter (90%)  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen05_blatalnfilt.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen05_blatalnfilt.png" width="750">
 
 
 You expect a stringent hits list of N22 mRNA and their annotation, based on existing Nipponbare genome annotation.  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen05_blatalnfilt_output.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen05_blatalnfilt_output.png" width="750">
 
 
 6. Post-process results: For next steps; Text Manipulation   
 Cut (c14)  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen06_txmancut.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen06_txmancut.png" width="750">
 
 
 Remove beginning (1st 5 lines)  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen06_rembegin.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen06_rembegin.png" width="750">
 
 
 7. Find-gene-by-terms: using the prior output , this gives a unique list of Nipponbare-anchored genes (the associated ones with your N22 genes), and annotation  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen07_findgeneterm.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen07_findgeneterm.png" width="750">
 
 
 The unique gene ID list (in context of Nipponbare)  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen07_findgeneterm_out.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen07_findgeneterm_out.png" width="750">
 
 
 ### Enrichment/over-representation analysis: from a list of candidate genes to biological hypotheses  
 
 1. Enrichment analysis (Nipponbare genome-based)  
-Using as input a subset list of Nipponbare genes, and a ranking column (e.g. expression value, -logPvalue, your ranking), we can find biological themes that are over-represented (enriched) in this list.    
-We use the QTL gene list from the previous exercise (qDTF2.2 , 149 genes), from the previous figure.  
+Using as input a subset list of Nipponbare genes, and a ranking column (e.g. expression value, -logPvalue, your ranking), we can find biological themes that are over-represented (enriched) in this list.  
+We use the QTL gene list from the previous exercise (**qDTF2.2** , 149 genes), from the previous figure.  
 
 Steps:  
 Post process Find-gene-by-terms result from previous analysis  
@@ -203,13 +203,13 @@ Post process Find-gene-by-terms result from previous analysis
 a. Text Manipulation -> Cut (c5)  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea01_txman_cut.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea01_txman_cut.png" width="750">
 
 
 b. Text Manipulation -> Add column (Add this value: 1, iterate: Yes)  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea01_txman_addcol.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea01_txman_addcol.png" width="750">
 
 
 d. fgsea 2 : find enrichment using (1) GO annotation , (2) MAPMAN pathways, (3) OGRO , (4) QTARO  
@@ -218,19 +218,19 @@ d. fgsea 2 : find enrichment using (1) GO annotation , (2) MAPMAN pathways, (3) 
 The prepared input file should look like this...  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_input.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_input.png">
 
 
 For fgsea 2, select the process file as input and for File has header, chooes NO  
 
   
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_menu.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_menu.png" width="750">
 
 
 You can save time on repeating the analyis for different annotations by just running the job again.  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_histpane.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_histpane.png"  width="250">
 
 
 The expected outputs for this analysis are the following:  
@@ -238,23 +238,23 @@ The expected outputs for this analysis are the following:
 GO  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_GO.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_GO.png" width="750">
 
 
 Mapman
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_mapman.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_mapman.png" width="750">
 
 
 OGRO
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_ogro.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_ogro.png" width="750">
 
 
 QTARO
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_qtaro.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_qtaro.png" width="750">
 
