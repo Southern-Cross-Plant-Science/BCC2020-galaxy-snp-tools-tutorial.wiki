@@ -42,11 +42,11 @@ Expected output: 23 mRNA sequences for N22 genes that hit the Nipponbare candida
 ### Forward genetics: From QTLs to candidate genes across genomes  
 1. Liftover_via_SNP: from Nipponbare to N22 variety (aus), which more related to the donor variety than Nipponbare (temp japonica)  
 Examine alignment & select the most realistic  
-same chromosome  
-fairly high match  
+    * same chromosome  
+    * fairly high match  
   
-Copy the lower & upper bound of Left & Right alignment, respectively, from the alignment output  
-May need Blat_alignment_filter (90%) OR Filter and Sort -> Filter (c14 ==<same as source chromosome>)  
+    Copy the lower & upper bound of Left & Right alignment, respectively, from the alignment output  
+    You may need to use Blat_alignment_filter (90%) *OR* Filter and Sort -> Filter (target chromosome column 14 is the same as the as source chromosome>)  
 
 
 2. Get genes by region(s)/IDs : from N22 mRNA; use the lower & upper bound of the lift-over results
