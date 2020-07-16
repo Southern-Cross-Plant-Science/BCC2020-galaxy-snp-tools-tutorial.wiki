@@ -168,6 +168,7 @@ Post-filtering result after 90% match filter...
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen01_blatalnfilt_postfilter.png" width="750">
 <br/>
+https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_2-1-1_liftover_qdtf22_NB-N22_fil90pct.txt
 <br/>
 
 Copy the lower & upper bound of Left & Right alignment (IN LIGHT BLUE RECTANGLES), respectively, from the filtered alignment output above (**Chr02:22947842–23769036**). This is now the lifted coordinates of the QTL in the target genome.  
@@ -189,6 +190,7 @@ Expected output:
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen02_getgenesrgn_output.png" width="350">
 <br/>
+https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_2-2_getgenes_N22_fil90pct.txt
 <br/>
 
 3. **Get-subseq** : from N22 mRNA  
@@ -202,6 +204,7 @@ EXPECTED OUTPUT. We now have the sequences of genes within the lifted-over QTL i
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen03_getsubseq_out.png" width="350">
 <br/>
+https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_2-3_getsubseq_N22.fasta
 <br/>
 
 :information_source: **The next steps are OPTIONAL in real-wold analysis. Usually, you would annotate these sequences against NCBI databases or other sources. For this tutorial, to quickly know more about the putative functions of these N22 genes, we will use the Nipponbare annotation as information source, through a sequence alignment exercise!**  
@@ -221,6 +224,7 @@ EXPECTED OUTPUT
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen04_findseq_out.png" width="750">
 <br/>
+https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_2-4_findseq_N22-NB_aln.txt
 <br/>
 
 5. **Blat_alignment_filter** (at least 90% match)  
@@ -253,6 +257,7 @@ EXPECTED INTERIM OUTPUT
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen06_rembegin_out.png" width="150">
 <br/>
+https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_2-5_6_findseq_N22-NB_aln_post_processed.txt
 <br/>
 
 7. **Find-gene-by-terms**: using the output from post-processing, this gives a unique list of Nipponbare-anchored genes (the associated ones with your N22 genes), and annotation  
@@ -265,6 +270,7 @@ EXPECTED RESULTS: The unique gene ID list (in context of Nipponbare) below...
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen07_findgeneterm_out.png" width="750">
 <br/>
+https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_2-7_findgene_N22-NB_aln_post_processed.txt
 <br/>
 
 ***
@@ -293,7 +299,7 @@ b. **Text Manipulation -> Add column** (Add this value: 1, iterate: Yes)
 <br/>
 <br/>
 
-d. **fgsea 2** : find enrichment using (1) GO annotation , (2) MAPMAN pathways, (3) OGRO , (4) QTARO  
+2. **fgsea 2** : find enrichment using (1) GO annotation , (2) MAPMAN pathways, (3) OGRO , (4) QTARO  
 <br/>
 <br/>
 
@@ -301,6 +307,7 @@ The prepared input file should look like this...
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_input.png" width="150">
 <br/>
+https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_3_a-b_findgene_N22-NB_aln_post_proc_fgsea2_format.txt
 <br/>
 
 For **fgsea 2**, select the process file as input and for File has header?, choose NO  
