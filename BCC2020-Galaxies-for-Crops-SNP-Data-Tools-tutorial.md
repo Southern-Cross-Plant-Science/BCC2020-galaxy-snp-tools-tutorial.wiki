@@ -43,10 +43,16 @@ Inspect the output, this should be a table of genes that have the search term in
 
 
 2. **Get-subseq** : select the output of the previous step, and the gene ID **column 6**, select Use a built-in gene database and O. sativa. Nipponbare cDNA annotation.  
-The expected output would be 23 cDNA FASTA sequences for the Nipponbare genes from step 1.  
 
 
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/revgen02_getsubseq.png" width="750">
+
+
+The expected output would be 23 cDNA FASTA sequences for the Nipponbare genes from step 1.  
+
+
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen02_getsubseq_out.png" width="400">
+
 
 
 3. **Find-seq** : This is essentially alignment of the Nipponbare genes to your target genome (N22). Use a **built-in gene database**, select reference database *O. sativa* N22 mRNA as the target.  
@@ -91,7 +97,7 @@ Expected output:
 Expected output: 23 mRNA sequences for N22 genes that hit the Nipponbare candidates.  
 
 
-<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen05_output.png" width="300">
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen05_output.png" width="400">
 
 
 
@@ -170,7 +176,7 @@ Select column 5 of previous output, use N22 mRNA database
 EXPECTED OUTPUT
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen03_getsubseq_out.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen03_getsubseq_out.png" width="750">
 
 
 4. **Find-seq**: using Nipponbare cDNA database, in order to annotate the N22 mRNA hits.  
@@ -185,7 +191,7 @@ Upon inspection of the alignment output, you may find gene duplicates and genome
 EXPECTED OUTPUT  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen04_findseq_out.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen04_findseq_out.png" width="750">
 
 
 5. **Blat_alignment_filter** (at least 90% match)  
@@ -216,7 +222,7 @@ You expect a stringent hits list of N22 mRNA and their annotation, based on exis
 EXPECTED OUTPUT
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen06_rembegin_out.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen06_rembegin_out.png" width="750">
 
 
 7. **Find-gene-by-terms**: using the output from post-processing, this gives a unique list of Nipponbare-anchored genes (the associated ones with your N22 genes), and annotation  
