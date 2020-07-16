@@ -23,11 +23,11 @@ Nipponbare annotations came from the efforts of [RGAP7](http://rice.plantbiology
 ***
 
 ## Tutorial exercises
-1. Reverse genetics  
+1. **Reverse genetics**  
 I’m interested in a trait and I wish to have a list of candidate genes to go after (preferably in a closely related variety).  
-2. Forward genetics  
+2. **Forward genetics**  
 I have a QTL from a biparental cross, mapped using markers from the reference (Nipponbare) genome, how does the QTL *look* like in another genome that’s closely related to my material?  
-3. Enriched/over-represented biological theme(s) from a selected list of genes  
+3. **Enriched/over-represented biological theme(s)** from a selected list of genes  
 I have a list of genes from a small QTL (or from a gene expression study) and I wish to know more of the biology behind this gene list.  
 
 <br/>
