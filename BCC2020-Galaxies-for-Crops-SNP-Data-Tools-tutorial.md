@@ -152,7 +152,7 @@ Pre-filtering the alignment result shows multiple hits on the probable location 
 <br/>
 <br/>
 
-You need to use **Blat_alignment_filter** OR **Filter and Sort -> Filter** (target chromosome column 14 should be the same as the as source chromosome>) In this example, a  **Blat_alignment_filter** of at least 90% works best.  
+You need to use **Blat_alignment_filter** OR **Filter and Sort -> Filter** (target chromosome column 14 should be the same as the as source chromosome) In this example, a  **Blat_alignment_filter** of at least 90% works best.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen01_liftover_filtaln.png" width="750">
 <br/>
