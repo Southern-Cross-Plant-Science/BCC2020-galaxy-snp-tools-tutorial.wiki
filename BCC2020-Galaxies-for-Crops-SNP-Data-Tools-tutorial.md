@@ -146,7 +146,7 @@ Leave the other settings to default for now. **HINT**: *you can tweak these para
 <br/>
 <br/>
 
-After execution, examine the alignment result and select the most realistic alignment:  
+After execution, there are 2 outputs: *Liftover region in...* , and *query sequence from ...*. Examine the alignment result **Liftover region in...** and select the most realistic alignment:  
     * same chromosome and spans a comparable region size (take note of the Q and T columns of the alignment!)  
     * fairly high match  
 <br/>
