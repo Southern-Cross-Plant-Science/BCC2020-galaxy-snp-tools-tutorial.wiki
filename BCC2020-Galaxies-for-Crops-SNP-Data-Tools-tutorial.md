@@ -130,9 +130,9 @@ In the following example, **qDTF2.2** was chosen for analysis. We will lift the 
 
 1. **Liftover_via_SNP**: from Nipponbare to N22 variety (aus), which more related to the donor variety than Nipponbare (temp japonica). 
 Select Nipponbare as the **source genome**.  
-Type in the coordinates of the QTL: **chromosome (from the source genome), left SNP position (start) and right SNP position (end) coordinates* in the tool's form EXACTLY as it appears above (especially the Chromosome name!).  
+Type in the coordinates of the QTL: **chromosome (from the source genome), left SNP position (start) and right SNP position (end) coordinates** in the tool's form EXACTLY as it appears above (especially the Chromosome name!).  
 Select N22 as the **target genome**.  
-Leave the other settings to default for now.  
+Leave the other settings to default for now. **HINT**: *you can tweak these parameters if your lift-over is failing.*  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen01_liftover.png" width="750">
 <br/>
