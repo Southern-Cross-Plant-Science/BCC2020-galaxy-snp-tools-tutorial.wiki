@@ -48,7 +48,7 @@ Inspect the output, this should be a table of genes that have the search term in
 <br/>
 <br/>
 
-2. **Get-subseq** : select the output of the previous step, and the gene ID **column 6**, select Use a built-in gene database and *O. sativa* Nipponbare cDNA annotation.  
+2. **Get-subseq** : select the output of the previous step, and the gene ID **column 6**, select **Use a built-in gene database**,then *O. sativa* Nipponbare cDNA annotation.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/revgen02_getsubseq.png" width="750">
 <br/>
@@ -195,7 +195,7 @@ EXPECTED OUTPUT. We now have the sequences of genes within the lifted-over QTL i
 <br/>
 <br/>
 
-:information_source: **The next steps are OPTIONAL in real-wold analysis. For this tutorial, we wish to know more about the putative functions of these N22 genes, hence we will use the Nipponbare annotation as information source, through a sequence alignment exercise!**  
+:information_source: **The next steps are OPTIONAL in real-wold analysis. Usually, you would annotate these sequences against NCBI databases or other sources. For this tutorial, to quickly know more about the putative functions of these N22 genes, we will use the Nipponbare annotation as information source, through a sequence alignment exercise!**  
 <br/>
 <br/>
 
