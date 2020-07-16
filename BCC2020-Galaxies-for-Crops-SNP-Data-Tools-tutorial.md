@@ -260,7 +260,7 @@ EXPECTED INTERIM OUTPUT
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_2-5_6_findseq_N22-NB_aln_post_processed.txt)
 <br/>
 
-7. **Find-gene-by-terms**: using the output from post-processing, this gives a unique list of Nipponbare-anchored genes (the associated ones with your N22 genes), and annotation  
+7. **Find-gene-by-terms**: use the output from post-processing steps 5 - 6 as input, then select **Use a list of terms/phrases from the history**. After execution,  this gives a unique list of Nipponbare-anchored genes (the associated ones with your N22 genes), and annotation  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen07_findgeneterm.png" width="750">
 <br/>
@@ -299,18 +299,15 @@ b. **Text Manipulation -> Add column** (Add this value: 1, iterate: Yes)
 <br/>
 <br/>
 
-2. **fgsea 2** : find enrichment using (1) GO annotation , (2) MAPMAN pathways, (3) OGRO , (4) QTARO  
-<br/>
-<br/>
-
-The prepared input file should look like this...  
+The prepared input file ready for enrichment analysis should look like this...  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_input.png" width="150">
 <br/>
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_3_a-b_findgene_N22-NB_aln_post_proc_fgsea2_format.txt)
 <br/>
 
-For **fgsea 2**, select the process file as input and for File has header?, choose NO  
+2. **fgsea 2** : find enriched processes/pathways/QTLs for the gene list using (1) GO annotation , (2) MAPMAN pathways, (3) OGRO , (4) QTARO.  
+Select the processed file as input for **fgsea 2**, and for File has header?, choose **NO**, then execute.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_menu.png" width="750">
 <br/>
