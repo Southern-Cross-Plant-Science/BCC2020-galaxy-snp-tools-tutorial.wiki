@@ -49,6 +49,7 @@ Inspect the output, this should be a table of genes that have the search term in
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen01_findgenebyterms_out.png" width="750">
 <br/>
+[Actual output:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen_1-1_findgene_NB_flowering.txt)
 <br/>
 
 2. **Get-subseq** : select the output of the previous step, and the gene ID **column 6**, select **Use a built-in gene database**,then *O. sativa* Nipponbare cDNA annotation.  
@@ -61,6 +62,7 @@ The expected output would be 23 cDNA FASTA sequences for the Nipponbare genes fr
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen02_getsubseq_out.png" width="400">
 <br/>
+[Actual output:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen_1-2_getsubseq_NB_flowering.fasta)
 <br/>
 
 3. **Find-seq** : This is essentially alignment of the Nipponbare genes to your target genome (N22). Use a **built-in gene database**, select reference database *O. sativa* N22 mRNA as the target.  
@@ -74,6 +76,7 @@ Expected output would be the alignment  of the 23 genes from Nipponbare to N22 m
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen03_findseq_out.png" width="750">
 <br/>
+[Actual output:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen_1-3_findseq_blat_NB-N22_flowering.txt)
 <br/>
 
 4. Post process to improve the alignment results and reduce the number of candidates from N22.  
@@ -95,6 +98,7 @@ Expected output:
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen04_output.png" width="750">
 <br/>
+[Actual output:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen_1-4_findseq_blat_NB-N22_flowering_filter_remove.txt)
 <br/>
 
 5. **Get-subseq**: As in step 2, this will extract the N22 gene (mRNA) sequences from the alignment. Use the output from the **Text Manipulation -> Remove beginning**, use gene ID **column 14**, select **built-in gene database** *O. sativa* N22 mRNA for this.  
@@ -107,6 +111,7 @@ Expected output: 23 mRNA sequences for N22 genes that hit the Nipponbare candida
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen05_output.png" width="400">
 <br/>
+[Actual output:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen_1-5_getsubseq_mRNA_N22.fasta)
 <br/>
 
 ***
@@ -150,6 +155,7 @@ Pre-filtering the alignment result shows multiple hits on the probable location 
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen01_liftover_prefilter.png" width="750">
 <br/>
+https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_2-1_liftover_qdtf22_NB-N22_raw.txt
 <br/>
 
 You need to use **Blat_alignment_filter** OR **Filter and Sort -> Filter** (target chromosome column 14 should be the same as the as source chromosome) In this example, a  **Blat_alignment_filter** of at least 90% works best.  
