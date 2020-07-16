@@ -194,7 +194,7 @@ Select column 5 of previous output, use N22 mRNA database
 
 EXPECTED OUTPUT. We now have the sequences of genes within the lifted-over QTL in N22!  
 <br/>
-<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen03_getsubseq_out.png" width="400">
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen03_getsubseq_out.png" width="350">
 <br/>
 <br/>
 
@@ -293,7 +293,7 @@ d. **fgsea 2** : find enrichment using (1) GO annotation , (2) MAPMAN pathways, 
 
 The prepared input file should look like this...  
 <br/>
-<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_input.png">
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_input.png" width="150">
 <br/>
 <br/>
 
