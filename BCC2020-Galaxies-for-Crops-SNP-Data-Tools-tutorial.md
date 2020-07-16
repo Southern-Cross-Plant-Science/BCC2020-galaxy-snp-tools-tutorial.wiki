@@ -316,19 +316,19 @@ GO
 <br/>
 <br/>
 
-Mapman
+Mapman  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_mapman.png" width="750">
 <br/>
 <br/>
 
-OGRO
+OGRO  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_ogro.png" width="750">
 <br/>
 <br/>
 
-QTARO
+QTARO  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea_fgsea_qtaro.png" width="750">
 <br/>
