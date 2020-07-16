@@ -293,7 +293,7 @@ a. **Text Manipulation -> Cut** (c5)
 <br/>
 <br/>
 
-b. **Text Manipulation -> Add column** (Add this value: 1, iterate: Yes)  
+b. **Text Manipulation -> Add column** (Add this value: **1**, iterate: **Yes**)  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/ea01_txman_addcol.png" width="750">
 <br/>
