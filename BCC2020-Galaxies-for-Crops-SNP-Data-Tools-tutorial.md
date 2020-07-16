@@ -42,7 +42,7 @@ Inspect the output, this should be a table of genes that have the search term in
 
 
 
-2. **Get-subseq** : select the output of the previous step, and the gene ID **column 6**, select Use a built-in gene database and O. sativa. Nipponbare cDNA annotation.  
+2. **Get-subseq** : select the output of the previous step, and the gene ID **column 6**, select Use a built-in gene database and *O. sativa* Nipponbare cDNA annotation.  
 
 
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/revgen02_getsubseq.png" width="750">
@@ -176,7 +176,7 @@ Select column 5 of previous output, use N22 mRNA database
 EXPECTED OUTPUT
 
 
-<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen03_getsubseq_out.png" width="750">
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen03_getsubseq_out.png" width="400">
 
 
 4. **Find-seq**: using Nipponbare cDNA database, in order to annotate the N22 mRNA hits.  
@@ -222,7 +222,7 @@ You expect a stringent hits list of N22 mRNA and their annotation, based on exis
 EXPECTED OUTPUT
 
 
-<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen06_rembegin_out.png" width="750">
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen06_rembegin_out.png" width="150">
 
 
 7. **Find-gene-by-terms**: using the output from post-processing, this gives a unique list of Nipponbare-anchored genes (the associated ones with your N22 genes), and annotation  
