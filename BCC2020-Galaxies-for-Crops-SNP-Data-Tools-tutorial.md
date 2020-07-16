@@ -195,7 +195,9 @@ EXPECTED OUTPUT. We now have the sequences of genes within the lifted-over QTL i
 <br/>
 <br/>
 
-:information_source: **The next steps are OPTIONAL in real-wold analysis. For this tutorial, we wish to know more about the putative functions of these genes, hence we will use the Nipponbare annotation as information source, through a sequence alignment exerce!**  
+:information_source: **The next steps are OPTIONAL in real-wold analysis. For this tutorial, we wish to know more about the putative functions of these N22 genes, hence we will use the Nipponbare annotation as information source, through a sequence alignment exercise!**  
+<br/>
+<br/>
 
 4. **Find-seq**: using Nipponbare cDNA database, in order to annotate the N22 mRNA hits.  
 <br/>
@@ -238,7 +240,7 @@ You expect a stringent hits list of N22 mRNA and their annotation, based on exis
 <br/>
 <br/>
 
-EXPECTED OUTPUT  
+EXPECTED INTERIM OUTPUT  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen06_rembegin_out.png" width="150">
 <br/>
@@ -250,7 +252,7 @@ EXPECTED OUTPUT
 <br/>
 <br/>
 
-The unique gene ID list (in context of Nipponbare) below...  
+EXPECTED RESULTS: The unique gene ID list (in context of Nipponbare) below...  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen07_findgeneterm_out.png" width="750">
 <br/>
@@ -263,7 +265,7 @@ The unique gene ID list (in context of Nipponbare) below...
 
 1. Enrichment analysis (Nipponbare genome-based)  
 Using as input a subset list of Nipponbare genes, and a ranking column (e.g. expression value, -logPvalue, your ranking), we can find biological themes that are over-represented (enriched) in this list.  
-We use the QTL gene list from the previous exercise (**qDTF2.2** , 149 genes), from the previous figure.  
+We use the QTL gene list from the previous exercise (**qDTF2.2** , 149 genes), from the previous exercise steps **2.4 - 2.7** (the optional steps).  
 <br/>
 
 Steps:  
