@@ -38,7 +38,7 @@ Inspect the output, this should be a table of genes that have the search term in
 
 [Click to see EXPECTED OUTPUT](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen01_findgenebyterms_out.png)
 
-<a href="http://https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen01_findgenebyterms_out.png/" target="_blank">Click to see EXPECTED OUTPUT</a>
+<a href="http://https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen01_findgenebyterms_out.png" target="_blank">Click to see EXPECTED OUTPUT</a>
 
 
 2. **Get-subseq** : select the output of the previous step, and the gene ID **column 6**, select Use a built-in gene database and O. sativa. Nipponbare cDNA annotation.  
