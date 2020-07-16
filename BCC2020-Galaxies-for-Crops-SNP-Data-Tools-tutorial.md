@@ -62,29 +62,27 @@ The expected output would be 23 cDNA FASTA sequences for the Nipponbare genes fr
 
 3. **Find-seq** : This is essentially alignment of the Nipponbare genes to your target genome (N22). Use a **built-in gene database**, select reference database *O. sativa* N22 mRNA as the target.  
 <br/>
-
-Expected output would be the alignment  of the 23 genes from Nipponbare to N22 mRNA.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen03_findseq.png" width="750">
 <br/>
 <br/>
 
-EXPECTED OUTPUT  
+Expected output would be the alignment  of the 23 genes from Nipponbare to N22 mRNA.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen03_findseq_out.png" width="750">
 <br/>
 <br/>
 
-4. Post process to improve the alignment results and reduce the number of candidates from N22.   
+4. Post process to improve the alignment results and reduce the number of candidates from N22. Use the output from the previous step.   
 <br/>
 
-**Blat-align-filter** – optional, to increase stringency  
+**Blat-align-filter** – though optional, this increases alignment stringency. Use the output from the **Find-seq** step  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen04a_blatalnfilt.png" width="750">
 <br/>
 <br/>
 
-**Text Manipulation -> Remove beginning** (1st 5 lines)  
+**Text Manipulation -> Remove beginning** (1st 5 lines), use the output of the **Blat-align-filter** if you filtered, OR the **Find-seq** step id you did not filter.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen04b_textman_remove.png" width="750">
 <br/>
@@ -96,7 +94,7 @@ Expected output:
 <br/>
 <br/>
 
-5. **Get-subseq**: As in step 2, this will extract the N22 gene (mRNA) sequences from the alignment. Use gene ID **column 14**, use a built-in gene database *O. sativa* N22 mRNA for this.  
+5. **Get-subseq**: As in step 2, this will extract the N22 gene (mRNA) sequences from the alignment. Use the output from the **Text Manipulation -> Remove beginning**, use gene ID **column 14**, select built-in gene database *O. sativa* N22 mRNA for this.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen05_getsubseq.png" width="750">
 <br/>
@@ -123,25 +121,29 @@ QTLs were identified in from a biparental cross where the donor parent is of var
 <br/>
 <br/>
 
-From table 5 of the publication, there are 2 QTLS we can use for the tutorial, with bp locations anchored to the Nipponbare genome:  
+From Table 5 of the publication, there are 2 QTLS we can use for the tutorial, with base locations anchored to the Nipponbare genome:  
 
     * GY_SS (grain yield under severe stress) qDTY11.2  : Chr11:25462601-26923782  
     * DTF_SS (days to flower under severe stress) qDTF2.2 : Chr2:22001414–22831782  
-In the following example, **qDTF2.2** was chosen for analysis.  
+In the following example, **qDTF2.2** was chosen for analysis. We will lift the coordinates of the QTL from Nipponbare to N22 genome using the tool **Liftover_via_SNP**.  
 <br/>
 
-1. **Liftover_via_SNP**: from Nipponbare to N22 variety (aus), which more related to the donor variety than Nipponbare (temp japonica)  
+1. **Liftover_via_SNP**: from Nipponbare to N22 variety (aus), which more related to the donor variety than Nipponbare (temp japonica). 
+Select Nipponbare as the **source genome**.  
+Type in the coordinates of the QTL: **chromosome (from the source genome), left SNP position (start) and right SNP position (end) coordinates* in the tool's form EXACTLY as it appears above (especially the Chromosome name!).  
+Select N22 as the **target genome**.  
+Leave the other settings to default for now.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen01_liftover.png" width="750">
 <br/>
 <br/>
 
-Examine alignment & select the most realistic alignment  
-    * same chromosome and spans a comparable region size  
+After execution, examine the alignment result and select the most realistic alignment:  
+    * same chromosome and spans a comparable region size (take note of the Q and T columns of the alignment!)  
     * fairly high match  
 <br/>
 
-Pre-filtering alignment shows multiple hits on the probable location of the lift-over coordinates...  
+Pre-filtering the alignment result shows multiple hits on the probable location of the lift-over coordinates...  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen01_liftover_prefilter.png" width="750">
 <br/>
@@ -159,15 +161,15 @@ Post-filtering result after 90% match filter...
 <br/>
 <br/>
 
-Copy the lower & upper bound of Left & Right alignment (IN LIGHT BLUE RECTANGLES), respectively, from the filtered alignment output above (**Chr02:22947842–23769036**)  
+Copy the lower & upper bound of Left & Right alignment (IN LIGHT BLUE RECTANGLES), respectively, from the filtered alignment output above (**Chr02:22947842–23769036**). This is now the lifted coordinates of the QTL in the target genome.  
 <br/>
 <br/>
 
-:warning:  **BE AWARE THAT LIFT-OVER DOESN'T WORK ALL THE TIME DUE TO SIGNIFICANT VARIATIONS ACROSS GENOMES AND ASSEMBLY ERRORS!**
+:warning:  **BE AWARE THAT LIFT-OVER DOESN'T WORK ALL THE TIME DUE TO INHERENT VARIATIONS ACROSS GENOMES AND ASSEMBLY ERRORS!**
 <br/>
 <br/>
 
-2. **Get genes by region(s)/IDs** : from N22 mRNA; use the lower & upper bound of the lift-over results.  
+2. **Get genes by region(s)/IDs** : To extract the genes in the QTL from N22 mRNA; use the lower & upper bound of the lift-over results.  
 Again, in the prior example **qDTF2.2**, this is **Chr02:22947842–23769036** .  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen02_getgenesrgn.png" width="750">
@@ -187,11 +189,13 @@ Select column 5 of previous output, use N22 mRNA database
 <br/>
 <br/>
 
-EXPECTED OUTPUT  
+EXPECTED OUTPUT. We now have the sequences of genes within the lifted-over QTL in N22!  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen03_getsubseq_out.png" width="400">
 <br/>
 <br/>
+
+:information_source: **The next steps are OPTIONAL in real-wold analysis. For this tutorial, we wish to know more about the putative functions of these genes, hence we will use the Nipponbare annotation as information source, through a sequence alignment exerce!**  
 
 4. **Find-seq**: using Nipponbare cDNA database, in order to annotate the N22 mRNA hits.  
 <br/>
