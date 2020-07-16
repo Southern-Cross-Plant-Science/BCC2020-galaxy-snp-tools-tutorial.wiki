@@ -9,7 +9,10 @@ The set of tools enable the inspection of genes/markers/QTLs across representati
 
 ## Tools implemented
 
-There are 8 tools and 4 rice genomes (indica IR64, aus N22. tropical japonica Azucena, temperate japonica Nipponbare; all with mRNA predictions but gene annotation only for Nipponbare) installed in this tool section.
+There are 8 tools and 4 rice genomes (indica [IR64](https://doi.org/10.1038/s41597-020-0438-2), aus [N22](https://doi.org/10.1038/s41588-018-0040-0), tropical japonica [Azucena](https://doi.org/10.1038/s41597-020-0438-2), temperate japonica [Nipponbare](https://doi.org/10.1186/1939-8433-6-4); all with mRNA predictions but gene annotation only for Nipponbare) installed in this tool section.
+<br/>
+
+Nipponbare annotations came from the efforts of [RGAP7](http://rice.plantbiology.msu.edu/), [Mapman](https://mapman.gabipd.org/mapmanstore), [OGRO](http://qtaro.abr.affrc.go.jp/ogro/tables), and [QTARO](http://qtaro.abr.affrc.go.jp/qtab/tables).
 <br/>
 <br/>
 
