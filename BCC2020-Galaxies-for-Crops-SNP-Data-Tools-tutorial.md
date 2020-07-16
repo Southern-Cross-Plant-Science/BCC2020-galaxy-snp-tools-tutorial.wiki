@@ -73,16 +73,16 @@ Expected output would be the alignment  of the 23 genes from Nipponbare to N22 m
 <br/>
 <br/>
 
-4. Post process to improve the alignment results and reduce the number of candidates from N22. Use the output from the previous step.   
+4. Post process to improve the alignment results and reduce the number of candidates from N22.  
 <br/>
 
-**Blat-align-filter** – though optional, this increases alignment stringency. Use the output from the **Find-seq** step  
+**Blat-align-filter** – though optional, this increases alignment stringency. For this step, use the output from the **Find-seq** step.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen04a_blatalnfilt.png" width="750">
 <br/>
 <br/>
 
-**Text Manipulation -> Remove beginning** (1st 5 lines), use the output of the **Blat-align-filter** if you filtered, OR the **Find-seq** step id you did not filter.  
+**Text Manipulation -> Remove beginning** (1st 5 lines), use the output of the **Blat-align-filter** if you filtered, OR the output from **Find-seq** step if you did not filter.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen04b_textman_remove.png" width="750">
 <br/>
@@ -94,7 +94,7 @@ Expected output:
 <br/>
 <br/>
 
-5. **Get-subseq**: As in step 2, this will extract the N22 gene (mRNA) sequences from the alignment. Use the output from the **Text Manipulation -> Remove beginning**, use gene ID **column 14**, select built-in gene database *O. sativa* N22 mRNA for this.  
+5. **Get-subseq**: As in step 2, this will extract the N22 gene (mRNA) sequences from the alignment. Use the output from the **Text Manipulation -> Remove beginning**, use gene ID **column 14**, select **built-in gene database** *O. sativa* N22 mRNA for this.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen05_getsubseq.png" width="750">
 <br/>
