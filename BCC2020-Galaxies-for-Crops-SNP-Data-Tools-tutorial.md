@@ -38,7 +38,7 @@ Steps and tools to use
 Inspect the output, this should be a table of genes that have the search term in their respective annotations.  
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen01_findgenebyterms_out.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen01_findgenebyterms_out.png" width="750">
 
 
 
@@ -59,7 +59,7 @@ Expected output would be the alignment  of the 23 genes from Nipponbare to N22 m
 EXPECTED OUTPUT
 
 
-https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen03_findseq_out.png
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen03_findseq_out.png" width="750">
 
 
 
