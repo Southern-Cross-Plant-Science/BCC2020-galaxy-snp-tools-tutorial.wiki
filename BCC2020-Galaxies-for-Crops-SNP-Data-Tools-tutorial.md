@@ -15,6 +15,8 @@ There are 8 tools and 4 rice genomes (with mRNA predictions, but gene annotation
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/01_main_page.png" width="750">
 
 
+***
+
 ## Tutorial exercises
 1. Reverse genetics  
 I’m interested in a trait and I wish to have a list of candidate genes to go after (preferably in a closely related variety).  
@@ -36,9 +38,8 @@ Steps and tools to use
 Inspect the output, this should be a table of genes that have the search term in their respective annotations.  
 
 
-[Click to see EXPECTED OUTPUT](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen01_findgenebyterms_out.png)
+https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen01_findgenebyterms_out.png
 
-<a href="http://https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen01_findgenebyterms_out.png" target="_blank">Click to see EXPECTED OUTPUT</a>
 
 
 2. **Get-subseq** : select the output of the previous step, and the gene ID **column 6**, select Use a built-in gene database and O. sativa. Nipponbare cDNA annotation.  
@@ -53,6 +54,13 @@ Expected output would be the alignment  of the 23 genes from Nipponbare to N22 m
 
 
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen03_findseq.png" width="750">
+
+
+EXPECTED OUTPUT
+
+
+https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen03_findseq_out.png
+
 
 
 4. Post process to improve the alignment results and reduce the number of candidates from N22.   
@@ -87,6 +95,8 @@ Expected output: 23 mRNA sequences for N22 genes that hit the Nipponbare candida
 
 
 
+***
+
 ### 2. Forward genetics: From QTLs to candidate genes across genomes  
 In this section, we will use published QTL mapping data from Yadav et al 2019, https://doi.org/10.1038/s41598-019-50880-z)  
 
@@ -97,7 +107,7 @@ In this section, we will use published QTL mapping data from Yadav et al 2019, h
 QTLs were identified in from a biparental cross where the donor parent is of variety group aus (Yadav et al. table 5 below). However, the markers used were anchored to the temperate japonica Nipponbare genome.   
 
 
-<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_yadav_tab5.png" width="750" >
+<img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen_yadav_tab5.png" width="600" >
 
 
 From table 5 of the publication, there are 2 QTLS we can use for the tutorial, with bp locations anchored to the Nipponbare genome:  
@@ -157,6 +167,12 @@ Select column 5 of previous output, use N22 mRNA database
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen03_getsubseq.png" width="750">
 
 
+EXPECTED OUTPUT
+
+
+https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen03_getsubseq_out.png
+
+
 4. **Find-seq**: using Nipponbare cDNA database, in order to annotate the N22 mRNA hits.  
 
 
@@ -164,6 +180,13 @@ Select column 5 of previous output, use N22 mRNA database
 
 
 Upon inspection of the alignment output, you may find gene duplicates and genome rearrangements if you look at the chromosome location of the Nipponbare genes, which may be different from the original location in N22 genome.  
+
+
+EXPECTED OUTPUT  
+
+
+https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen04_findseq_out.png
+
 
 5. **Blat_alignment_filter** (at least 90% match)  
 
@@ -190,6 +213,12 @@ You expect a stringent hits list of N22 mRNA and their annotation, based on exis
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen06_rembegin.png" width="750">
 
 
+EXPECTED OUTPUT
+
+
+https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen06_rembegin_out.png
+
+
 7. **Find-gene-by-terms**: using the output from post-processing, this gives a unique list of Nipponbare-anchored genes (the associated ones with your N22 genes), and annotation  
 
 
@@ -202,6 +231,8 @@ The unique gene ID list (in context of Nipponbare) below...
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen07_findgeneterm_out.png" width="750">
 
 
+***
+
 ### 3. Enrichment/over-representation analysis: from a list of candidate genes to biological hypotheses  
 
 1. Enrichment analysis (Nipponbare genome-based)  
@@ -209,7 +240,7 @@ Using as input a subset list of Nipponbare genes, and a ranking column (e.g. exp
 We use the QTL gene list from the previous exercise (**qDTF2.2** , 149 genes), from the previous figure.  
 
 Steps:  
-1. Post process **Find-gene-by-terms** result from previous analysis  
+1. Post process **Find-gene-by-terms** result from previous analysis. See previous figure...  
 
 a. **Text Manipulation -> Cut** (c5)  
 
