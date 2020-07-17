@@ -186,7 +186,7 @@ Again, in the prior example **qDTF2.2**, this is **Chr02:22947842–23769036** .
 <br/>
 <br/>
 
-Expected output:  
+Expected output: the list of **149 genes (mRNA)** in the liftover QTL  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen02_getgenesrgn_output.png" width="350">
 <br/>
