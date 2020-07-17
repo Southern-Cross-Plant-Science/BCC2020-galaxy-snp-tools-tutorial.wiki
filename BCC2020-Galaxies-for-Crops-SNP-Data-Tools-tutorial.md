@@ -33,6 +33,8 @@ I have a list of genes from a small QTL (or from a gene expression study) and I 
 <br/>
 <br/>
 
+***
+
 ### 1. Reverse genetics - : from a trait to a list of candidate genes across genomes  
 Let's find a list of candidate genes for the *flowering* trait in the N22 genome.  
 
