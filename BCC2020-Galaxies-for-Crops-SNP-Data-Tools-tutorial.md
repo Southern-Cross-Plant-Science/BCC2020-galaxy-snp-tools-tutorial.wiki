@@ -132,7 +132,7 @@ QTLs were identified in from a biparental cross where the donor parent is of var
 From Table 5 of the publication, there are 2 QTLS we can use for the tutorial, with base locations anchored to the Nipponbare genome:  
 
     * GY_SS (grain yield under severe stress) qDTY11.2  : Chr11:25462601-26923782  
-    * DTF_SS (days to flower under severe stress) qDTF2.2 : Chr2:22001414–22831782  
+    * DTF_SS (days to flower under severe stress) qDTF2.2 : Chr2:22001414-22831782  
 In the following example, **qDTF2.2** was chosen for analysis. We will lift the coordinates of the QTL from Nipponbare to N22 genome using the tool **Liftover_via_SNP**.  
 <br/>
 
@@ -193,6 +193,10 @@ Expected output:
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/fwgen_2-2_getgenes_N22_fil90pct.txt)
 <br/>
 
+:information_source:  As an exercise, you can check qDTF2.2 in Nipponbare using **Get-genes-by-region(s)-IDs**, plugging in the original Nipponbare coordinates (Chr2:22001414-22831782), and find that there are **137 genes/167 mRNAs** in this region.  
+<br/>
+
+
 3. **Get-subseq** : from N22 mRNA  
 Select column 5 of previous output, use N22 mRNA database  
 <br/>
@@ -200,7 +204,7 @@ Select column 5 of previous output, use N22 mRNA database
 <br/>
 <br/>
 
-EXPECTED OUTPUT. We now have the sequences of genes within the lifted-over QTL in N22!  
+EXPECTED OUTPUT. We now have the sequences of **149 genes (mRNA)** within the lifted-over QTL in N22!  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen03_getsubseq_out.png" width="350">
 <br/>
