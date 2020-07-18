@@ -74,7 +74,7 @@ The expected output would be 23 cDNA FASTA sequences for the Nipponbare genes fr
 <br/>
 <br/>
 
-Expected output would be the alignment  of the 23 genes from Nipponbare to N22 mRNA.  
+Expected output would be the alignment (in [PSL](https://genome.ucsc.edu/FAQ/FAQformat.html#format2) format) of the 23 genes from Nipponbare to N22 mRNA.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen03_findseq_out.png" width="750">
 <br/>
