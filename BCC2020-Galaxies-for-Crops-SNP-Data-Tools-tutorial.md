@@ -67,7 +67,7 @@ The expected output would be 23 cDNA FASTA sequences for the Nipponbare genes fr
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/revgen_1-2_getsubseq_NB_flowering.fasta)
 <br/>
 
-3. **Find-seq** : This is essentially alignment of the Nipponbare genes to your target genome (N22). Use a **built-in gene database**, select reference database *O. sativa* N22 mRNA as the target.  
+3. **Find-seq** : This is essentially alignment (using the software [blat](https://genome.cshlp.org/content/12/4/656)) of the Nipponbare genes to your target genome (N22). Use a **built-in gene database**, select reference database *O. sativa* N22 mRNA as the target.  
 <br/>
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/revgen03_findseq.png" width="750">
