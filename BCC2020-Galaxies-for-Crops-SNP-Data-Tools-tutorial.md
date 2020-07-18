@@ -149,7 +149,7 @@ Leave the other settings to default for now. **HINT**: *you can tweak these para
 <br/>
 
 After execution, there are 2 outputs: *Liftover region in...* , and *query sequence from ...*. Examine the alignment result **Liftover region in...** and select the most realistic alignment:  
-    * same chromosome and spans a comparable region size (take note of the Q and T columns of the alignment!)  
+    * same chromosome and spans a comparable region size (take note of the **Q** and **T** columns of the alignment!)  
     * fairly high match  
 <br/>
 
@@ -160,7 +160,7 @@ Pre-filtering the alignment result shows multiple hits on the probable location 
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/fwgen_2-1_liftover_qdtf22_NB-N22_raw.txt)
 <br/>
 
-You need to use **Blat_alignment_filter** OR **Filter and Sort -> Filter** (target chromosome column 14 should be the same as the as source chromosome) In this example, a  **Blat_alignment_filter** of at least 90% works best.  
+You need to use **Blat_alignment_filter** OR **Filter and Sort -> Filter** (target chromosome in column 14 should be **the same** as the source genome's chromosome) In this example, a  **Blat_alignment_filter** of at least 90% works best.  
 <br/>
 <img src="https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/blob/master/fwgen01_liftover_filtaln.png" width="750">
 <br/>
@@ -173,7 +173,7 @@ Post-filtering result after 90% match filter...
 [OUTPUT:right-click to save as or open in new tab](https://github.com/Southern-Cross-Plant-Science/BCC2020-galaxy-snp-tools-tutorial/raw/master/fwgen_2-1-1_liftover_qdtf22_NB-N22_fil90pct.txt)
 <br/>
 
-Copy the lower & upper bound of Left & Right alignment (IN LIGHT BLUE RECTANGLES), respectively, from the filtered alignment output above (**Chr02:22947842–23769036**). This is now the lifted coordinates of the QTL in the target genome.  
+Copy the lower and upper bound of Left & Right alignment (**IN LIGHT BLUE RECTANGLES**), respectively, from the filtered alignment output above (**Chr02:22947842–23769036**). This is now the lifted coordinates of the QTL in the target genome.  
 <br/>
 <br/>
 
