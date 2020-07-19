@@ -5,7 +5,7 @@ SNP Data Tools implement solutions for easy identification of candidate genes fo
 
 A long-standing issue in rice molecular genetics/breeding is the failure of trait-linked molecular markers and genes to work across rice varieties, due to the deep population structure and genome variation between different rice varietal groups.
 
-The set of tools, originally published in [Rice Galaxy](https://doi.org/10.1093/gigascience/giz156), enables the inspection of genes/markers/QTLs across representative rice varietal groups, to aid in the design of markers and identification of alleles across rice varieties.
+The set of tools, originally published in [Rice Galaxy](https://doi.org/10.1093/gigascience/giz156) and now updated, enables the inspection of genes/markers/QTLs across representative rice varietal groups, to aid in the design of markers and identification of alleles across rice varieties.
 
 ## Tools implemented
 
